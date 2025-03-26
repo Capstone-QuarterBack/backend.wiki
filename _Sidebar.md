@@ -1,5 +1,5 @@
 <details>
-<summary>📁 Java Convention</summary>
+<summary> <h3>📁 Java Convention</h3></summary>
 
 - [코드 스타일 컨벤션](코드-스타일-컨벤션)
 - [JAVA 코딩 컨벤션](JAVA-코딩-컨벤션)
@@ -16,7 +16,7 @@
 </details>
 
 <details>
-<summary>✅ 깃 및 PR 컨벤션</summary>
+<summary><h3>✅ 깃 및 PR 컨벤션</h3></summary>
 
 - [Git 컨벤션](Git-컨벤션)
 - [Issue, PR 컨벤션](Issue-PR-컨벤션)
@@ -26,7 +26,7 @@
 </details>
 
 <details>
-<summary>✅ 서버 배포 과정</summary>
+<summary><h3>✅ 서버 배포 과정</h3></summary>
 
 - [docker 설정](docker)
 - [AWS EC2 생성](AWS)
